@@ -1,1 +1,7 @@
-Aca vamos a probar mi conocimiento adquirido en The Odin Project.
+The Odin Project
+
+Intro to HTML and Intro to CSS project
+
+Odin Recipe Page.
+
+2026
